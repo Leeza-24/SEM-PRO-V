@@ -1,0 +1,13 @@
+{
+    "crop": "maize",
+    "classes": [
+        "Cercospora Leaf Spot",
+        "Common Rust",
+        "Healthy",
+        "Northern Leaf Blight"
+    ],
+    "total_images": 4188,
+    "training_images": 4188,
+    "test_accuracy": 0.9443561434745789,
+    "test_loss": 0.16253632307052612
+}

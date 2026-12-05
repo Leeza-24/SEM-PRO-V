@@ -1,0 +1,16 @@
+{
+    "crop": "cotton",
+    "classes": [
+        "Bacterial Blight",
+        "Curl Virus",
+        "Healthy",
+        "Herbicide Growth Damage",
+        "Leaf Hopper Jassids",
+        "Leaf Redding",
+        "Leaf Variegation"
+    ],
+    "total_images": 2136,
+    "training_images": 2136,
+    "test_accuracy": 0.9003115296363831,
+    "test_loss": 0.2886498272418976
+}
